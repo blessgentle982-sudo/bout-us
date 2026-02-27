@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Introduction</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+        line-height: 1.6;
+        color: #111;
+    }
+
+    /* HEADER */
+    header {
+        background: #000;
+        color: #fff;
+        padding: 15px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header .logo {
+        font-size: 20px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        opacity: 0.6;
+    }
+
+    /* HERO */
+    .hero {
+        height: 60vh;
+        background: url("https://img.freepik.com/free-photo/high-angle-people-working-travel-agency_52683-136426.jpg") center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-align: center;
+        position: relative;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+    }
+
+    .hero h1 {
+        position: relative;
+        font-size: 48px;
+        letter-spacing: 3px;
+    }
+
+    /* SECTION GENERAL */
+    section {
+        padding: 80px 15%;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .section-title p {
+        color: #666;
+    }
+
+    /* INTRO TEXT */
+    .intro-text p {
+        margin-bottom: 20px;
+        font-size: 16px;
+        color: #333;
+    }
+
+    /* TWO COLUMN SECTION */
+    .two-column {
+        display: flex;
+        gap: 50px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .two-column img {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .two-column .text {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .two-column .text h3 {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #000;
+        color: #fff;
+        padding: 40px 15%;
+        font-size: 14px;
+    }
+
+    footer .footer-links {
+        margin-bottom: 20px;
+    }
+
+    footer a {
+        color: #fff;
+        text-decoration: none;
+        margin-right: 20px;
+    }
+
+    footer a:hover {
+        opacity: 0.6;
+    }
+
+    @media (max-width: 768px) {
+        section {
+            padding: 60px 10%;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo"> <img src="treasure logo.png" alt="treasure agency logo"
+        height="5%" width="6%" aria-hidden="true"></div>
+    <nav>
+        <a href="https://www.travelers.com/">travelers</a>
+        <a href="https://blessgentle982-sudo.github.io/My-webpage/">jobs</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>INTRODUCTION</h1>
+</section>
+
+<!-- COMPANY INTRO -->
+<section>
+    <div class="section-title">
+        <h2>TREASURE AGENCY</h2>
+        <p>Global Traveling Agency</p>
+    </div>
+
+    <div class="intro-text">
+    <p>
+Founded in 2017, Treasure Agency was built on a bold belief — that true intergrity is rare, powerful, and meant to shine globally.**
+
+From the very beginning, Treasure Agency has been more than just a traveling Agency. We are a creative powerhouse dedicated to discovering, developing, traveling, and elevating exceptional Journies.
+ Our foundation was built on passion, innovation, and an unwavering commitment to excellence.
+Since our establishment, we have continuously evolved with the changing global Traveling landscape, embracing new trends while
+ setting our own standards. We don’t just follow culture — we help shape it.
+
+At Treasure Agency, every Traveler is a story waiting to be told, a vision waiting to be realized, and a treasure waiting to be 
+discovered.
+At Treasure Agency, we believe Traveling alone is not enough — it must be refined, protected, and strategically positioned.
+
+        </p>
+
+        <p>
+We prioritize long-term growth over short-term success. Every TRAVELER receives personalized training, branding strategy, and creative
+ direction tailored to their identity.
+</P>
+<P>
+We combine Traveling freedom with professional structure. This balance allows creativity to thrive while ensuring global competitiveness.
+From local stages to international agencies, our strategies are designed with a global audience in mind.
+
+We actively explore new oppurtinities, digital platforms, and evolving traveling trends to keep our clients ahead of the curve.
+
+We don’t just imagine traveling — we build icons.
+</P>
+        </p>
+    </div>
+</section>
+
+<!-- VISION / BRAND SECTION -->
+<section>
+    <div class="two-column">
+        <img src="PEOPLE WORKING TOGETHER.png" alt="Vision Image">
+
+        <div class="text">
+            <h3>Our Vision</h3>
+            <p>
+            ur mission is to discover hidden oppurtunities, validate them with integrity and innovation,
+             and elevate them onto the global stage.
+            </p>
+            <p>
+            We are committed to:
+Creating opportunities that empower travelers
+ Producing jobs that inspires and connects people worldwide
+ Building a sustainable and ethical traveling ecosystem
+Shaping the future of global traveling through creativity and excellence.
+
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- STRENGTHS SECTION -->
+<section>
+    <div class="two-column">
+        <div class="text">
+            <h3>Our Strength</h3>
+            <p>
+            At Treasure Agency, we believe every great legacy begins with a vision — and we exist to turn vision into reality.
+            </p>
+        </div>
+
+        <img src="strnght.jpg" alt="Strength Image">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-links">
+        <a href="https://wa.link/e6ofjv">Contact</a>
+    </div>
+
+    <p>
+        © 2026 TREASURE AGENCY. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>
